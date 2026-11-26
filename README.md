@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 
 #### Portfolios: 
 
-T4 Code: https://t4-code-sable.vercel.app
+T4 Code: [https://t4-code-sable.vercel.app](https://www.t4-code.com.br/)
 
 T4 Commerce: https://www.t4-commerce.com.br
 
@@ -38,7 +38,7 @@ Biblioteca: https://biblioteca.t4-commerce.com.br/biblioteca
 
 T4 Agendamentos: https://scheduling.t4-commerce.com.br
 
-Tributei Certo: https://www.tributeicerto.com.br
+joaOrigem: https://www.joaorigemtributaria.com.br
 
 Material de contrução: https://material-construcao.t4-commerce.com.br
 
